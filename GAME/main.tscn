@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://cnmunrkhosv5e"]
+[gd_scene load_steps=5 format=3 uid="uid://cnmunrkhosv5e"]
 
 [ext_resource type="Texture2D" uid="uid://dlfrv28d2ffbp" path="res://assets/assets/art/backgrounds/pitch-background.png" id="1_vcodn"]
 [ext_resource type="Texture2D" uid="uid://b6raf56ilwt7t" path="res://assets/assets/art/backgrounds/pitch-pattern.png" id="2_vql1m"]
 [ext_resource type="Texture2D" uid="uid://coymtcplfwohm" path="res://assets/assets/art/backgrounds/pitch-lines.png" id="3_we6fm"]
+[ext_resource type="PackedScene" uid="uid://d0kjhhoalh071" path="res://GAME/player.tscn" id="4_vql1m"]
 
 [node name="MAIN" type="Node2D"]
 
@@ -21,3 +22,6 @@ centered = false
 [node name="LINE" type="Sprite2D" parent="BG"]
 texture = ExtResource("3_we6fm")
 centered = false
+
+[node name="Player" parent="." instance=ExtResource("4_vql1m")]
+position = Vector2(164, 129)
